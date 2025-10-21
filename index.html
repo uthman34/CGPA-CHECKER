@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- AOS css CDN  -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color:#f8f9fa;
+
+        }
+        .card-header {
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1); 
+        }
+    </style>
+</head>
+<div class="container d-flex justify-content-center align-items-center" style="height: 100vh;">
+    <div class="card shadow gap-3 p-3 rounded-4 " style="width: 25rem; background-color: rgb(228, 221, 221);" data-aos="fade-right"
+        data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+        <div class="card-header bg-primary text-white">
+            <h5 class="card-title text-center " data-aos="fade-zoom-in" data-aos-easing="ease-in-back"
+                data-aos-delay="300">CGPA Checker</h5>
+        </div>
+        <p class="text-muted text-center mb-0" data-aos="fade-zoom-in" data-aos-easing="ease-in-back"
+            data-aos-delay="450">CGPA Checker for LAUTECH </p>
+        <input type="number" placeholder="Enter Your CGPA Score" id="cgpaResult" data-aos="fade-zoom-in"
+            data-aos-easing="ease-in-back" data-aos-delay="550">
+        <button onclick="cgpaCheck()" class="btn btn-success w-100 mt-2 mx-auto" data-aos="fade-zoom-in"
+            data-aos-easing="ease-in-back" data-aos-delay="650">Check BMI</button>
+        <div id="showResult" class="fw-bold  text-center" data-aos="fade-zoom-in" data-aos-easing="ease-in-back"
+            data-aos-delay="750">...</div>
+        <div class="card-footer py-2">
+            <p class="text-muted text-center mb-0">FLUX 2025</p>
+        </div>
+    </div>
+</div>
+
+<body>
+    <!-- jscdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+    <script src="index.js"></script>
+    <!-- AOS JS cnd -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
